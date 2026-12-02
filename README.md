@@ -1,6 +1,6 @@
 # US case law: The trial and other courts of District of Columbia
 
-Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the trial and other courts of District of Columbia, United States, which global-law reads at `united-states/district-of-columbia-other-courts/caselaw/`.
+Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the trial and other courts of District of Columbia, United States, which global-law reads at `united-states/district-of-columbia/other-courts/caselaw/`.
 
 Every published opinion of the trial and other courts of District of Columbia in the Caselaw Access Project, as a git history: one file per decision, one commit
 per decision, dated the day it was decided. 1,312 decisions from 1841-05-01 to the end of the source (D.C., S.C.D.C. (N.S.), D.C. (patent), F. Cas., Colo. L. Rep.).
